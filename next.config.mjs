@@ -3,9 +3,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-  experimental: {
-    serverComponentsExternalPackages: ["bcryptjs", "@prisma/client", "xlsx"],
-  },
+  serverExternalPackages: ["bcryptjs", "@prisma/client", "xlsx"],
 };
 
 export default nextConfig;
