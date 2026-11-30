@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { requireApiAuth } from "@/lib/auth";
-import { canUserAccessChat } from "@/lib/chat-sync";
-import { prisma } from "@/lib/prisma";
-import { emitToRoom, emitToUser } from "@/lib/realtime";
+import { requireApiAuth } from "../../../../../lib/auth";
+import { canUserAccessChat } from "../../../../../lib/chat-sync";
+import { prisma } from "../../../../../lib/prisma";
+import { emitToRoom, emitToUser } from "../../../../../lib/realtime";
 
 export async function GET(
   req: NextRequest,

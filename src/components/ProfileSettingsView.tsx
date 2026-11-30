@@ -2,9 +2,9 @@
 
 import React, { useEffect, useState } from "react";
 import { Lock, Moon, Save, Sun, User as UserIcon } from "lucide-react";
-import { Avatar, Badge, Button, Card, Input, Textarea } from "@/components/ui/Primitives";
-import { useTheme } from "@/components/ThemeProvider";
-import { ROLE_LABELS, formatDateTimeUz } from "@/lib/utils";
+import { Avatar, Badge, Button, Card, Input, Textarea } from "./ui/Primitives";
+import { useTheme } from "./ThemeProvider";
+import { ROLE_LABELS, formatDateTimeUz } from "../lib/utils";
 
 interface MeData {
   id: string;

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "../../../../lib/prisma";
 import {
   checkLoginRateLimit,
   createUserSession,
@@ -10,7 +10,7 @@ import {
   setSessionCookie,
   verifyPassword,
   writeAuditLog,
-} from "@/lib/auth";
+} from "../../../../lib/auth";
 
 const loginSchema = z.object({
   username: z.string().trim().min(2, "Login kiritilishi shart").max(80),

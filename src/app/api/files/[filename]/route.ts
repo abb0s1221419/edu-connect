@@ -1,10 +1,10 @@
 import fs from "fs/promises";
 import path from "path";
 import { NextRequest, NextResponse } from "next/server";
-import { requireApiAuth } from "@/lib/auth";
-import { canUserAccessChat } from "@/lib/chat-sync";
-import { prisma } from "@/lib/prisma";
-import { UPLOAD_DIR } from "@/lib/upload";
+import { requireApiAuth } from "../../../../lib/auth";
+import { canUserAccessChat } from "../../../../lib/chat-sync";
+import { prisma } from "../../../../lib/prisma";
+import { UPLOAD_DIR } from "../../../../lib/upload";
 
 const EXT_TO_MIME: Record<string, string> = {
   ".jpg": "image/jpeg",

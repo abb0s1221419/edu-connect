@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { requireApiAuth, writeAuditLog, getClientIp } from "@/lib/auth";
-import { prisma } from "@/lib/prisma";
+import { requireApiAuth, writeAuditLog, getClientIp } from "../../../../lib/auth";
+import { prisma } from "../../../../lib/prisma";
 
 export async function GET() {
   const auth = await requireApiAuth(["ADMIN"]);

@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { requireApiAuth } from "@/lib/auth";
-import { saveValidatedImage } from "@/lib/upload";
+import { requireApiAuth } from "../../../lib/auth";
+import { saveValidatedImage } from "../../../lib/upload";
 
 export async function POST(req: NextRequest) {
   const auth = await requireApiAuth();

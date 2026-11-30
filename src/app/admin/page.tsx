@@ -11,8 +11,8 @@ import {
   Users,
   UsersRound,
 } from "lucide-react";
-import { Badge, Button, Card } from "@/components/ui/Primitives";
-import { formatDateTimeUz } from "@/lib/utils";
+import { Badge, Button, Card } from "../../components/ui/Primitives";
+import { formatDateTimeUz } from "../../lib/utils";
 
 interface StatsData {
   stats: {

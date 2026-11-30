@@ -1,6 +1,6 @@
-import { prisma } from "@/lib/prisma";
-import { emitToRoom, emitToUser, syncUserSocketRooms } from "@/lib/realtime";
-export { canUserAccessChat, canUserManageChat } from "@/lib/chat-access";
+import { prisma } from "./prisma";
+import { emitToRoom, emitToUser, syncUserSocketRooms } from "./realtime";
+export { canUserAccessChat, canUserManageChat } from "./chat-access";
 
 /**
  * Avtomatik chat xonasi yaratish va sinxronizatsiya qilish.

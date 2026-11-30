@@ -2,8 +2,8 @@
 
 import React, { useEffect, useState } from "react";
 import { BarChart3, Download, ShieldCheck } from "lucide-react";
-import { Badge, Button, Card } from "@/components/ui/Primitives";
-import { formatDateTimeUz } from "@/lib/utils";
+import { Badge, Button, Card } from "../../../components/ui/Primitives";
+import { formatDateTimeUz } from "../../../lib/utils";
 
 interface ReportPayload {
   stats: {

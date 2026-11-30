@@ -3,7 +3,7 @@
 import React, { useCallback, useEffect, useState } from "react";
 import Link from "next/link";
 import { BookOpen, Link2, MessageSquare, Plus, Sparkles, Trash2 } from "lucide-react";
-import { Badge, Button, Card, Input, Modal, Select, Textarea } from "@/components/ui/Primitives";
+import { Badge, Button, Card, Input, Modal, Select, Textarea } from "../../../components/ui/Primitives";
 
 interface SubjectItem {
   id: string;

@@ -14,8 +14,8 @@ import {
   Sun,
   Moon,
 } from "lucide-react";
-import { Button, Input } from "@/components/ui/Primitives";
-import { useTheme } from "@/components/ThemeProvider";
+import { Button, Input } from "../../components/ui/Primitives";
+import { useTheme } from "../../components/ThemeProvider";
 
 export default function LoginPage() {
   const router = useRouter();

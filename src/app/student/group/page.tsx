@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from "react";
 import { Building2, Users } from "lucide-react";
-import { Avatar, Badge, Card } from "@/components/ui/Primitives";
+import { Avatar, Badge, Card } from "../../../components/ui/Primitives";
 
 interface GroupMember {
   id: string;

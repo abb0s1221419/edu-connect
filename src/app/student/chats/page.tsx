@@ -1,7 +1,7 @@
 import React from "react";
 import { redirect } from "next/navigation";
-import { getCurrentUser } from "@/lib/auth";
-import { ChatWorkspace } from "@/components/ChatWorkspace";
+import { getCurrentUser } from "../../../lib/auth";
+import { ChatWorkspace } from "../../../components/ChatWorkspace";
 
 export const dynamic = "force-dynamic";
 

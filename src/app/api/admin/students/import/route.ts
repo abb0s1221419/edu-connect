@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import * as XLSX from "xlsx";
-import { hashPassword, requireApiAuth, writeAuditLog, getClientIp } from "@/lib/auth";
-import { syncStudentGroupMembership } from "@/lib/chat-sync";
-import { prisma } from "@/lib/prisma";
+import { hashPassword, requireApiAuth, writeAuditLog, getClientIp } from "../../../../../lib/auth";
+import { syncStudentGroupMembership } from "../../../../../lib/chat-sync";
+import { prisma } from "../../../../../lib/prisma";
 
 interface ImportRow {
   fullName?: string;

@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, BookOpen, MessageSquare, Users, UsersRound } from "lucide-react";
-import { Badge, Button, Card } from "@/components/ui/Primitives";
-import { formatTimeUz } from "@/lib/utils";
+import { Badge, Button, Card } from "../../components/ui/Primitives";
+import { formatTimeUz } from "../../lib/utils";
 
 interface TeacherAssignmentItem {
   id: string;

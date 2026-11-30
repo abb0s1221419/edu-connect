@@ -3,8 +3,8 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { Bell, CheckCheck } from "lucide-react";
-import { Button, Card, EmptyState } from "@/components/ui/Primitives";
-import { formatDateTimeUz } from "@/lib/utils";
+import { Button, Card, EmptyState } from "../../../components/ui/Primitives";
+import { formatDateTimeUz } from "../../../lib/utils";
 
 interface Notif {
   id: string;

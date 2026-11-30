@@ -18,7 +18,7 @@ import {
   Input,
   Modal,
   Select,
-} from "@/components/ui/Primitives";
+} from "../../../components/ui/Primitives";
 
 interface GroupItem {
   id: string;

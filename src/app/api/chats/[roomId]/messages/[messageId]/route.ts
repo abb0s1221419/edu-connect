@@ -1,9 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
-import { requireApiAuth } from "@/lib/auth";
-import { canUserAccessChat, canUserManageChat } from "@/lib/chat-sync";
-import { prisma } from "@/lib/prisma";
-import { emitToRoom } from "@/lib/realtime";
+import { requireApiAuth } from "../../../../../../lib/auth";
+import { canUserAccessChat, canUserManageChat } from "../../../../../../lib/chat-sync";
+import { prisma } from "../../../../../../lib/prisma";
+import { emitToRoom } from "../../../../../../lib/realtime";
 
 const editSchema = z.object({
   content: z.string().trim().min(1, "Xabar matni bo‘sh bo‘lmasligi kerak").max(4000),

@@ -20,9 +20,9 @@ import {
   Users,
   X,
 } from "lucide-react";
-import { Avatar, Badge, Button, Input, Modal, Textarea } from "@/components/ui/Primitives";
-import { cn, formatDateUz, formatTimeUz, ROLE_LABELS } from "@/lib/utils";
-import type { AuthenticatedUser } from "@/lib/auth";
+import { Avatar, Badge, Button, Input, Modal, Textarea } from "./ui/Primitives";
+import { cn, formatDateUz, formatTimeUz, ROLE_LABELS } from "../lib/utils";
+import type { AuthenticatedUser } from "../lib/auth";
 
 interface ChatRoomSummary {
   id: string;

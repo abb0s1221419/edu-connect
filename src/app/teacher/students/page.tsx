@@ -2,7 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import { Search, ShieldCheck } from "lucide-react";
-import { Avatar, Badge, Card, Input, Select } from "@/components/ui/Primitives";
+import { Avatar, Badge, Card, Input, Select } from "../../../components/ui/Primitives";
 
 interface StudentRow {
   studentId: string;

@@ -10,8 +10,8 @@ import {
   MessageSquare,
   Users,
 } from "lucide-react";
-import { Badge, Button, Card } from "@/components/ui/Primitives";
-import { formatTimeUz } from "@/lib/utils";
+import { Badge, Button, Card } from "../../components/ui/Primitives";
+import { formatTimeUz } from "../../lib/utils";
 
 interface StudentOverview {
   groupAssignment: {

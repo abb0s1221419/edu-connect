@@ -5,8 +5,8 @@ import {
   SESSION_COOKIE_NAME,
   writeAuditLog,
   getClientIp,
-} from "@/lib/auth";
-import { prisma } from "@/lib/prisma";
+} from "../../../../lib/auth";
+import { prisma } from "../../../../lib/prisma";
 
 export async function POST(req: NextRequest) {
   const user = await getCurrentUser();

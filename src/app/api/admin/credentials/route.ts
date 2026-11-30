@@ -5,8 +5,8 @@ import {
   revokeAllUserSessions,
   writeAuditLog,
   getClientIp,
-} from "@/lib/auth";
-import { prisma } from "@/lib/prisma";
+} from "../../../../lib/auth";
+import { prisma } from "../../../../lib/prisma";
 
 export async function GET(req: NextRequest) {
   const auth = await requireApiAuth(["ADMIN"]);

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { X } from "lucide-react";
-import { cn, getInitials } from "@/lib/utils";
+import { cn, getInitials } from "../../lib/utils";
 
 export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "outline" | "ghost" | "danger";

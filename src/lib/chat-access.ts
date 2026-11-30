@@ -1,5 +1,5 @@
-import { prisma } from "@/lib/prisma";
-import type { AuthenticatedUser } from "@/lib/session-core";
+import { prisma } from "./prisma";
+import type { AuthenticatedUser } from "./session-core";
 
 export async function canUserAccessChat(
   user: AuthenticatedUser,

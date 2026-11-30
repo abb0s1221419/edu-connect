@@ -3,7 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { BookOpen, MessageSquare } from "lucide-react";
-import { Avatar, Badge, Button, Card } from "@/components/ui/Primitives";
+import { Avatar, Badge, Button, Card } from "../../../components/ui/Primitives";
 
 interface SubjectRow {
   id: string;

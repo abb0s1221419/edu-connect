@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import { requireApiAuth } from "@/lib/auth";
-import { prisma } from "@/lib/prisma";
+import { requireApiAuth } from "../../../lib/auth";
+import { prisma } from "../../../lib/prisma";
 
 export async function GET() {
   const auth = await requireApiAuth();

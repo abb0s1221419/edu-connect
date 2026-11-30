@@ -1,5 +1,5 @@
 import crypto from "crypto";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "./prisma";
 
 export const SESSION_COOKIE_NAME = "edu_connect_session";
 

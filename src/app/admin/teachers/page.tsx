@@ -2,7 +2,7 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import { Edit3, Plus, Search, ShieldCheck, Trash2 } from "lucide-react";
-import { Avatar, Badge, Button, Card, Input, Modal } from "@/components/ui/Primitives";
+import { Avatar, Badge, Button, Card, Input, Modal } from "../../../components/ui/Primitives";
 
 interface TeacherItem {
   id: string;

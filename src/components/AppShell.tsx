@@ -27,10 +27,10 @@ import {
   FolderTree,
   X,
 } from "lucide-react";
-import { Avatar, Badge } from "@/components/ui/Primitives";
-import { useTheme } from "@/components/ThemeProvider";
-import { cn, formatTimeUz, ROLE_LABELS } from "@/lib/utils";
-import type { AuthenticatedUser } from "@/lib/auth";
+import { Avatar, Badge } from "./ui/Primitives";
+import { useTheme } from "./ThemeProvider";
+import { cn, formatTimeUz, ROLE_LABELS } from "../lib/utils";
+import type { AuthenticatedUser } from "../lib/auth";
 
 export interface NavItem {
   label: string;

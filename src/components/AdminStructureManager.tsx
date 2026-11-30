@@ -2,8 +2,8 @@
 
 import React, { useCallback, useEffect, useMemo, useState } from "react";
 import { Edit3, Plus, Search, Trash2 } from "lucide-react";
-import { Badge, Button, Card, Input, Modal, Select } from "@/components/ui/Primitives";
-import { INSTITUTION_TYPE_LABELS } from "@/lib/utils";
+import { Badge, Button, Card, Input, Modal, Select } from "./ui/Primitives";
+import { INSTITUTION_TYPE_LABELS } from "../lib/utils";
 
 export type StructureEntity =
   | "institution"

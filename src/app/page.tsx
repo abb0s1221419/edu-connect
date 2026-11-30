@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { getCurrentUser, getDashboardPathForRole } from "@/lib/auth";
+import { getCurrentUser, getDashboardPathForRole } from "../lib/auth";
 
 export const dynamic = "force-dynamic";
 

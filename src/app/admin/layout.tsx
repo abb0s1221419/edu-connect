@@ -1,7 +1,7 @@
 import React from "react";
 import { redirect } from "next/navigation";
-import { getCurrentUser, getDashboardPathForRole } from "@/lib/auth";
-import { AppShell, type NavItem } from "@/components/AppShell";
+import { getCurrentUser, getDashboardPathForRole } from "../../lib/auth";
+import { AppShell, type NavItem } from "../../components/AppShell";
 
 export const dynamic = "force-dynamic";
 

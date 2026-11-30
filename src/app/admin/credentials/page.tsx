@@ -2,8 +2,8 @@
 
 import React, { useCallback, useEffect, useState } from "react";
 import { Ban, CheckCircle2, KeyRound, Search, ShieldAlert } from "lucide-react";
-import { Badge, Button, Card, Input, Modal, Select } from "@/components/ui/Primitives";
-import { formatDateTimeUz, ROLE_LABELS } from "@/lib/utils";
+import { Badge, Button, Card, Input, Modal, Select } from "../../../components/ui/Primitives";
+import { formatDateTimeUz, ROLE_LABELS } from "../../../lib/utils";
 
 interface UserCred {
   id: string;

@@ -2,14 +2,14 @@ import crypto from "crypto";
 import bcrypt from "bcryptjs";
 import { cookies } from "next/headers";
 import { NextRequest, NextResponse } from "next/server";
-import { prisma } from "@/lib/prisma";
+import { prisma } from "./prisma";
 import {
   SESSION_COOKIE_NAME,
   hashToken,
   getSessionFromRawToken,
   type UserRole,
   type AuthenticatedUser,
-} from "@/lib/session-core";
+} from "./session-core";
 
 export {
   SESSION_COOKIE_NAME,

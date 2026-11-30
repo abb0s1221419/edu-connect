@@ -1,5 +1,5 @@
 import React from "react";
-import { AdminStructureManager } from "@/components/AdminStructureManager";
+import { AdminStructureManager } from "../../../components/AdminStructureManager";
 
 export default function AdminDepartmentsPage() {
   return <AdminStructureManager entity="department" />;
