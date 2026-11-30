@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <title>EDU CONNECT — Portfolio Slaydlar</title>
+  <style>
+    @page {
+      size: 13.333in 7.5in;
+      margin: 0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: #0f172a;
+      background: #ffffff;
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+    .slide {
+      width: 13.333in;
+      height: 7.5in;
+      padding: 0.6in 0.75in;
+      page-break-after: always;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .slide:last-child { page-break-after: auto; }
+
+    .slide-dark {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+      color: #ffffff;
+    }
+    .slide-light {
+      background: #f8fafc;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+    .badge-dark { background: rgba(255,255,255,0.15); color: #bfdbfe; border: 1px solid rgba(255,255,255,0.25); }
+    .badge-blue { background: #dbeafe; color: #1d4ed8; }
+    h1 { font-size: 46px; font-weight: 800; line-height: 1.15; margin-top: 20px; }
+    h2 { font-size: 34px; font-weight: 800; color: #0f172a; margin-bottom: 10px; }
+    .subtitle { font-size: 20px; line-height: 1.5; color: #cbd5e1; max-width: 900px; margin-top: 18px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 28px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 24px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 24px; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    .card-dark {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.16);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .stat-num { font-size: 42px; font-weight: 800; color: #2563eb; }
+    .stat-title { font-size: 17px; font-weight: 700; margin-top: 6px; color: #0f172a; }
+    .stat-desc { font-size: 13px; color: #64748b; margin-top: 6px; line-height: 1.45; }
+    ul { list-style: none; margin-top: 14px; }
+    li { font-size: 15px; line-height: 1.65; color: #334155; padding-left: 18px; position: relative; margin-bottom: 6px; }
+    li::before { content: "•"; color: #2563eb; font-weight: bold; position: absolute; left: 0; }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #94a3b8;
+      border-top: 1px solid rgba(148, 163, 184, 0.25);
+      padding-top: 12px;
+    }
+    .tech-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+    .tech-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .table-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+    .table-item {
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #1e293b;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- SLAYD 1: MUQOVA -->
+  <section class="slide slide-dark">
+    <div>
+      <span class="badge badge-dark">LOYIHA PORTFOLIOSI &amp; TAQDIMOT</span>
+      <h1>EDU CONNECT — Ta&apos;lim Chat Platformasi</h1>
+      <p class="subtitle">
+        Universitet, maktab, kollej va litseylar uchun noldan ishlab chiqilgan zamonaviy,
+        xavfsiz (RBAC) va real-time akademik muloqot ekotizimi.
+      </p>
+      <div class="tech-row">
+        <span class="tech-pill">Next.js 14 (App Router)</span>
+        <span class="tech-pill">TypeScript</span>
+        <span class="tech-pill">Socket.IO Real-time</span>
+        <span class="tech-pill">Prisma ORM (17 jadval)</span>
+        <span class="tech-pill">Tailwind CSS + Dark Mode</span>
+        <span class="tech-pill">Bcryptjs + RBAC</span>
+      </div>
+    </div>
+    <div class="footer">
+      <span>EDU CONNECT • EdTech SaaS Platforma</span>
+      <span>Slayd 1 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLAYD 2: KO'RSATKICHLAR -->
+  <section class="slide slide-light">
+    <div>
+      <span class="badge badge-blue">TIZIM KO‘LAMI VA REAL MA&apos;LUMOTLAR</span>
+      <h2 style="margin-top: 14px;">Yirik Universitet Miqyosidagi Baza</h2>
+      <p style="font-size: 16px; color: #64748b;">Platforma 5,000+ foydalanuvchi bilan tezkor ishlashga optimallashtirilgan (paginatsiya va indekslar bilan).</p>
+      <div class="grid-4">
+        <div class="card">
+          <div class="stat-num">5,000</div>
+          <div class="stat-title">Talabalar</div>
+          <div class="stat-desc">200 ta guruhga har birida 25 nafardan to‘liq taqsimlangan</div>
+        </div>
+        <div class="card">
+          <div class="stat-num" style="color: #4f46e5;">400</div>
+          <div class="stat-title">O‘qituvchilar</div>
+          <div class="stat-desc">Dotsent, Professor, Katta o‘qituvchi va PhD mutaxassislar</div>
+        </div>
+        <div class="card">
+          <div class="stat-num" style="color: #059669;">5 / 30</div>
+          <div class="stat-title">Fakultet va Kafedra</div>
+          <div class="stat-desc">5 ta fakultet, 30 ta yo‘nalish va 120 ta kurs bosqichi</div>
+        </div>
+        <div class="card">
+          <div class="stat-num" style="color: #d97706;">402</div>
+          <div class="stat-title">Chat Xonalari</div>
+          <div class="stat-desc">60 ta fan bo‘yicha avtomatik shakllangan guruh chatlari</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>EDU CONNECT • Ma&apos;lumotlar Bazasi Ko‘rsatkichlari</span>
+      <span>Slayd 2 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLAYD 3: AVTOMATIK CHAT VA BAZA -->
+  <section class="slide slide-light">
+    <div>
+      <span class="badge badge-blue">ASOSIY INNOVATSIYA VA ARXITEKTURA</span>
+      <h2 style="margin-top: 14px;">Avtomatik Chat Xonalari Dvigateli</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="font-size: 20px; color: #1d4ed8;">Qanday ishlaydi?</h3>
+          <ul>
+            <li>Admin <strong>Guruh + Fan + O‘qituvchi</strong> ni biriktirganda tizim avtomatik chat xonasi yaratadi (masalan: <em>309-guruh | Ma&apos;lumotlar bazasi</em>).</li>
+            <li>Shu guruhning barcha talabalari va o‘qituvchi avtomatik chat a&apos;zosiga aylanadi.</li>
+            <li>O‘qituvchi almashtirilsa, chatdagi o‘qituvchi huquqi avtomatik yangilanadi.</li>
+            <li>Talaba boshqa guruhga ko‘chirilsa, eski guruh chatlaridan chiqarilib, yangi guruh chatlariga qo‘shiladi.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="font-size: 20px; color: #1d4ed8;">18 ta Relyatsion Jadval (Prisma)</h3>
+          <div class="table-grid">
+            <div class="table-item">Users</div>
+            <div class="table-item">Students</div>
+            <div class="table-item">Teachers</div>
+            <div class="table-item">Institutions</div>
+            <div class="table-item">Faculties</div>
+            <div class="table-item">Departments</div>
+            <div class="table-item">Courses</div>
+            <div class="table-item">Groups</div>
+            <div class="table-item">Subjects</div>
+            <div class="table-item">TeacherAssignments</div>
+            <div class="table-item">ChatRooms</div>
+            <div class="table-item">ChatMembers</div>
+            <div class="table-item">Messages</div>
+            <div class="table-item">MessageAttachments</div>
+            <div class="table-item">Notifications</div>
+            <div class="table-item">AuditLogs</div>
+            <div class="table-item">UserSessions</div>
+            <div class="table-item">LoginAttempts</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>EDU CONNECT • Arxitektura va Ma&apos;lumotlar Bazasi</span>
+      <span>Slayd 3 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLAYD 4: UCHTA ROL -->
+  <section class="slide slide-light">
+    <div>
+      <span class="badge badge-blue">FOYDALANUVCHI ROLLARI VA FUNKSIYALAR</span>
+      <h2 style="margin-top: 14px;">Har Bir Rol Uchun Maxsus Kabinet</h2>
+      <div class="grid-3">
+        <div class="card">
+          <span class="badge" style="background: #f3e8ff; color: #7e22ce;">SUPER ADMIN</span>
+          <ul>
+            <li>5,000 talaba va 400 ustoz CRUD</li>
+            <li>Excel / CSV ommaviy import</li>
+            <li>Universitet, fakultet, kafedra, guruhlar</li>
+            <li>Fan biriktirish va avto-chat yaratish</li>
+            <li>Parol tiklash va vaqtincha bloklash</li>
+            <li>Hisobotlar va Audit CSV eksport</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge" style="background: #fef3c7; color: #b45309;">O‘QITUVCHI</span>
+          <ul>
+            <li>Biriktirilgan guruhlar va fanlar</li>
+            <li>Real-time matn va rasm yuborish</li>
+            <li>Xabarlarni tahrirlash va o‘chirish</li>
+            <li>Chat nomi va tavsifini o‘zgartirish</li>
+            <li>Admin ruxsati bilan talabalarni boshqarish</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="badge" style="background: #dbeafe; color: #1d4ed8;">TALABA</span>
+          <ul>
+            <li>Shaxsiy profil va guruh ma&apos;lumotlari</li>
+            <li>Faqat o‘z guruhining fan chatlari</li>
+            <li>Real-time yozishish va rasm yuborish</li>
+            <li>O‘qilmagan xabarlar sanagichi</li>
+            <li>Guruhdoshlar va ustozlar ro‘yxati</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>EDU CONNECT • Rollar va Imkoniyatlar</span>
+      <span>Slayd 4 / 5</span>
+    </div>
+  </section>
+
+  <!-- SLAYD 5: XAVFSIZLIK -->
+  <section class="slide slide-dark">
+    <div>
+      <span class="badge badge-dark">XAVFSIZLIK VA TEST NATIJALARI</span>
+      <h1 style="font-size: 38px;">Server Tomonlama Qat&apos;iy Himoya (RBAC)</h1>
+      <div class="grid-3" style="margin-top: 32px;">
+        <div class="card-dark">
+          <h3 style="font-size: 19px; color: #93c5fd;">Autentifikatsiya &amp; Sessiya</h3>
+          <p style="font-size: 14px; color: #e2e8f0; margin-top: 10px; line-height: 1.6;">
+            Parollar 12-raundli <strong>bcryptjs</strong> bilan xeshlanadi. HTTP-only cookie va <code>UserSessions</code> jadvali orqali bloklangan foydalanuvchi sessiyasi darhol bekor qilinadi.
+          </p>
+        </div>
+        <div class="card-dark">
+          <h3 style="font-size: 19px; color: #93c5fd;">Guruhlar Izolyatsiyasi</h3>
+          <p style="font-size: 14px; color: #e2e8f0; margin-top: 10px; line-height: 1.6;">
+            Talaba URL manzilini o‘zgartirib yoki API orqali boshqa guruh chatiga kira olmaydi — server darajasida <strong>403 Forbidden</strong> qaytariladi.
+          </p>
+        </div>
+        <div class="card-dark">
+          <h3 style="font-size: 19px; color: #93c5fd;">Magic-Bytes Rasm Himoyasi</h3>
+          <p style="font-size: 14px; color: #e2e8f0; margin-top: 10px; line-height: 1.6;">
+            Yuklanayotgan rasmlar ichki bayt sarlavhasi (JPG, PNG, WEBP, GIF) orqali tekshiriladi va <code>/api/files/[filename]</code> orqali avtorizatsiya bilan uzatiladi.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="footer">
+      <span>EDU CONNECT • Xavfsizlik va Yakuniy Xulosa</span>
+      <span>Slayd 5 / 5</span>
+    </div>
+  </section>
+
+</body>
+</html>
